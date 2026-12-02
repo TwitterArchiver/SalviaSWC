@@ -1,0 +1,420 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2124708374482911509",
+    "created_at": "2026-11-23T03:35:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:35:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124708374482911509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1217439608654270464",
+          "start": 3,
+          "username": "StrawberryC208"
+        },
+        {
+          "end": 32,
+          "id": "1193970287458557952",
+          "start": 20,
+          "username": "JunkieBodhi"
+        },
+        {
+          "end": 41,
+          "id": "1583906554050379776",
+          "start": 33,
+          "username": "IItayaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124708374482911509",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124564739661677044",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @StrawberryC208: @JunkieBodhi @IItayaa yeas actually most of their content are copied from psychonaut wiki\n\nthere are more like\nhttps://…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2124708374482911509",
+        "created_at": "2026-11-23T03:35:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:35:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124708374482911509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1217439608654270464",
+              "start": 3,
+              "username": "StrawberryC208"
+            },
+            {
+              "end": 32,
+              "id": "1193970287458557952",
+              "start": 20,
+              "username": "JunkieBodhi"
+            },
+            {
+              "end": 41,
+              "id": "1583906554050379776",
+              "start": 33,
+              "username": "IItayaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124708374482911509",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124564739661677044",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @StrawberryC208: @JunkieBodhi @IItayaa yeas actually most of their content are copied from psychonaut wiki\n\nthere are more like\nhttps://…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1217439608654270464",
+        "conversation_id": "2124462488984990106",
+        "created_at": "2026-11-22T18:04:41.000Z",
+        "display_text_range": [
+          22,
+          268
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124564739661677044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1193970287458557952",
+              "start": 0,
+              "username": "JunkieBodhi"
+            },
+            {
+              "end": 21,
+              "id": "1583906554050379776",
+              "start": 13,
+              "username": "IItayaa"
+            }
+          ],
+          "urls": [
+            {
+              "description": "引言",
+              "display_url": "od-wiki.com/index.html",
+              "end": 134,
+              "expanded_url": "https://www.od-wiki.com/index.html",
+              "start": 111,
+              "status": 200,
+              "title": "欢迎来到 od-wiki.com",
+              "unwound_url": "https://www.od-wiki.com/index.html",
+              "url": "https://t.co/iWgZ3LlDOX"
+            },
+            {
+              "description": "在这里所有od知识都是自由开源编辑的，你可以来解决你的疑惑，顺便帮我们完善我们的od百科喵！",
+              "display_url": "freeodwiki.org",
+              "end": 214,
+              "expanded_url": "https://freeodwiki.org",
+              "start": 191,
+              "status": 200,
+              "title": "FreeODWiki主页 - FreeODwiki——可自由编辑的开源Overdose百科",
+              "unwound_url": "https://freeodwiki.org",
+              "url": "https://t.co/yEys4eBqGf"
+            },
+            {
+              "display_url": "crystallize.club/wiki",
+              "end": 238,
+              "expanded_url": "https://www.crystallize.club/wiki",
+              "start": 215,
+              "status": 200,
+              "title": "Crystallize Wiki",
+              "unwound_url": "https://www.crystallize.club/wiki",
+              "url": "https://t.co/Ws6bvC143E"
+            },
+            {
+              "display_url": "x.com/linerfunction/…",
+              "end": 292,
+              "expanded_url": "https://twitter.com/linerfunction/status/2122811046838608094",
+              "start": 269,
+              "url": "https://t.co/FOtqc507HV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124564739661677044",
+        "in_reply_to_user_id": "1193970287458557952",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 80,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122811046838608094",
+            "type": "quoted"
+          },
+          {
+            "id": "2124466345530077490",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JunkieBodhi @IItayaa yeas actually most of their content are copied from psychonaut wiki\n\nthere are more like\nhttps://t.co/iWgZ3LlDOX(very first one, most new wikis are written based on it)\nhttps://t.co/yEys4eBqGf\nhttps://t.co/Ws6bvC143E\nand theres even a game making https://t.co/FOtqc507HV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124708374482911509",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6005,
+          "following_count": 1040,
+          "like_count": 27095,
+          "listed_count": 11,
+          "media_count": 615,
+          "tweet_count": 8394
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-15T13:33:27.000Z",
+        "description": "🐱Full time cat :3 part time artist\n🍓19yo｜Audhd｜They/He/Meow｜English not native\n🎨SFW art/animation/fursuit/music\n\n🔞Spam: @2StrawberryC208\n💌@_Blue_Maple_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "2StrawberryC208"
+              },
+              {
+                "end": 151,
+                "start": 138,
+                "username": "_Blue_Maple_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "strawberryc208.straw.page/commission",
+                "end": 23,
+                "expanded_url": "https://strawberryc208.straw.page/commission",
+                "start": 0,
+                "url": "https://t.co/NsavqpMlVd"
+              }
+            ]
+          }
+        },
+        "id": "1217439608654270464",
+        "is_identity_verified": false,
+        "location": "COMMISSION waitinglist open➡️",
+        "most_recent_tweet_id": "2124565255636595136",
+        "name": "StrawberryC208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1217439608654270464/1795196913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123255017536970752/wbkzvGPZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9184,
+          "following_count": 4257,
+          "like_count": 10212,
+          "listed_count": 29,
+          "media_count": 1773,
+          "tweet_count": 5586
+        },
+        "url": "https://t.co/NsavqpMlVd",
+        "username": "StrawberryC208",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-11T19:14:50.000Z",
+        "description": "Bodhisattva looking to help. DMs always open. Never be afraid to tell me! Judement free zone! it's all ok! My home is #drugtwt. Backup @BodhisattvaJJ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 126,
+                "start": 118,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 149,
+                "start": 135,
+                "username": "BodhisattvaJJ"
+              }
+            ]
+          }
+        },
+        "id": "1193970287458557952",
+        "is_identity_verified": false,
+        "location": "Mount Emei. #drugtwt peak",
+        "most_recent_tweet_id": "2124695108238885219",
+        "name": "Junkie Jesus(Bodhi)",
+        "pinned_tweet_id": "2118838828215517186",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1193970287458557952/1791866267",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109866162087489536/xxvNSp43_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 201,
+          "like_count": 2868,
+          "listed_count": 1,
+          "media_count": 127,
+          "tweet_count": 2675
+        },
+        "url": "",
+        "username": "JunkieBodhi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-22T19:42:39.000Z",
+        "description": "low life scum | Incorrect and hated | greed is my best virtue | Hitters top guy | described as having \"theyfab aura\" | Read Stirner | Sank Max |",
+        "id": "1583906554050379776",
+        "is_identity_verified": false,
+        "location": "Boiler Room of Hell",
+        "most_recent_tweet_id": "2124653629441278419",
+        "name": "Itaya",
+        "pinned_tweet_id": "1923004900343976411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583906554050379776/1719330744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055725716038201344/O4bvorRO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 1271,
+          "like_count": 558068,
+          "listed_count": 4,
+          "media_count": 832,
+          "tweet_count": 45924
+        },
+        "url": "",
+        "username": "IItayaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

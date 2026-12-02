@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116022517316161536",
+        "3_2116022517328662528"
+      ],
+      "media_source_tweet_id": [
+        "2116022527629918716",
+        "2116022527629918716"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "conversation_id": "2116046887304221026",
+    "created_at": "2026-10-30T05:57:46.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:57:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116046887304221026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1837755308174987265",
+          "start": 3,
+          "username": "siwan_swan_yang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gxw6SwJXCo",
+          "end": 93,
+          "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+          "media_key": "3_2116022517316161536",
+          "start": 70,
+          "url": "https://t.co/gxw6SwJXCo"
+        },
+        {
+          "display_url": "pic.x.com/gxw6SwJXCo",
+          "end": 93,
+          "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+          "media_key": "3_2116022517328662528",
+          "start": 70,
+          "url": "https://t.co/gxw6SwJXCo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116046887304221026",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116022517316161536"
+      },
+      {
+        "media_key": "3_2116022517328662528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116022527629918716",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @siwan_swan_yang: 二代目账号又被封了🫠…\n不过移除了帖子应该申诉不了了，，\n\n看到的互 fo 可以帮我转一下帖吗😣 https://t.co/gxw6SwJXCo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116022517316161536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2fRLFbkAAPc82.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116022517328662528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2fRLIaUAArA2a.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116022517316161536",
+            "3_2116022517328662528"
+          ],
+          "media_source_tweet_id": [
+            "2116022527629918716",
+            "2116022527629918716"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "conversation_id": "2116046887304221026",
+        "created_at": "2026-10-30T05:57:46.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:57:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116046887304221026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1837755308174987265",
+              "start": 3,
+              "username": "siwan_swan_yang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gxw6SwJXCo",
+              "end": 93,
+              "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+              "media_key": "3_2116022517316161536",
+              "start": 70,
+              "url": "https://t.co/gxw6SwJXCo"
+            },
+            {
+              "display_url": "pic.x.com/gxw6SwJXCo",
+              "end": 93,
+              "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+              "media_key": "3_2116022517328662528",
+              "start": 70,
+              "url": "https://t.co/gxw6SwJXCo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116046887304221026",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116022517316161536"
+          },
+          {
+            "media_key": "3_2116022517328662528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116022527629918716",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @siwan_swan_yang: 二代目账号又被封了🫠…\n不过移除了帖子应该申诉不了了，，\n\n看到的互 fo 可以帮我转一下帖吗😣 https://t.co/gxw6SwJXCo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116022517316161536",
+            "3_2116022517328662528"
+          ]
+        },
+        "author_id": "1837755308174987265",
+        "conversation_id": "2116022527629918716",
+        "created_at": "2026-10-30T04:20:59.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116022527629918716"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gxw6SwJXCo",
+              "end": 72,
+              "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+              "media_key": "3_2116022517316161536",
+              "start": 49,
+              "url": "https://t.co/gxw6SwJXCo"
+            },
+            {
+              "display_url": "pic.x.com/gxw6SwJXCo",
+              "end": 72,
+              "expanded_url": "https://x.com/siwan_swan_yang/status/2116022527629918716/photo/1",
+              "media_key": "3_2116022517328662528",
+              "start": 49,
+              "url": "https://t.co/gxw6SwJXCo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116022527629918716",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116022517316161536"
+          },
+          {
+            "media_key": "3_2116022517328662528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "二代目账号又被封了🫠…\n不过移除了帖子应该申诉不了了，，\n\n看到的互 fo 可以帮我转一下帖吗😣 https://t.co/gxw6SwJXCo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116046887304221026",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5803,
+          "following_count": 1054,
+          "like_count": 26875,
+          "listed_count": 10,
+          "media_count": 611,
+          "tweet_count": 8357
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-22T07:26:29.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "20110815.xyz",
+                "end": 23,
+                "expanded_url": "http://20110815.xyz",
+                "start": 0,
+                "url": "https://t.co/Y3sxkYg84B"
+              }
+            ]
+          }
+        },
+        "id": "1837755308174987265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116028188401000906",
+        "name": "Sy Yann（三代账号互 fo 寻回中",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116020802751807488/MK4rN5kf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 26,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 13
+        },
+        "url": "https://t.co/Y3sxkYg84B",
+        "username": "siwan_swan_yang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

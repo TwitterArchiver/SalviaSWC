@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2125734001981948249",
+    "created_at": "2026-11-26T06:00:49.000Z",
+    "display_text_range": [
+      30,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T07:00:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125832127405330597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1747704021341683712",
+          "start": 0,
+          "username": "LinerFunction"
+        },
+        {
+          "end": 29,
+          "id": "2113592456377958400",
+          "start": 15,
+          "username": "Amechan1alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125832127405330597",
+    "in_reply_to_user_id": "1747704021341683712",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125808931180281872",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LinerFunction @Amechan1alter ???"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2125734001981948249",
+        "created_at": "2026-11-26T06:00:49.000Z",
+        "display_text_range": [
+          30,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125832127405330597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1747704021341683712",
+              "start": 0,
+              "username": "LinerFunction"
+            },
+            {
+              "end": 29,
+              "id": "2113592456377958400",
+              "start": 15,
+              "username": "Amechan1alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125832127405330597",
+        "in_reply_to_user_id": "1747704021341683712",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125808931180281872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinerFunction @Amechan1alter ???"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1747704021341683712",
+        "conversation_id": "2125734001981948249",
+        "created_at": "2026-11-26T04:28:39.000Z",
+        "display_text_range": [
+          26,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:28:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125808931180281872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1659962043460354050",
+              "start": 0,
+              "username": "SalviaSWC"
+            },
+            {
+              "end": 25,
+              "id": "2113592456377958400",
+              "start": 11,
+              "username": "Amechan1alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125808931180281872",
+        "in_reply_to_user_id": "1659962043460354050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125734562500362331",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SalviaSWC @Amechan1alter 已加入语料库"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125832127405330597",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6045,
+          "following_count": 1049,
+          "like_count": 27324,
+          "listed_count": 11,
+          "media_count": 618,
+          "tweet_count": 8428
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-function",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function",
+                "start": 0,
+                "url": "https://t.co/GOWItROHKa"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2125808931180281872",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 85,
+          "like_count": 138,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 755
+        },
+        "url": "https://t.co/GOWItROHKa",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:06.000Z",
+        "description": "早以逝去之人，早已宽恕之罪\n互关寻回\n脑叶公司ba | 绫主 | 黑红紫绿巧莲 | 言切\no割双修 | 友全部LGBTQA+",
+        "id": "2113592456377958400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125816834129797556",
+        "name": "雨鈴3.0",
+        "pinned_tweet_id": "2120447468936868346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113592456377958400/1794389466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120449220042006528/KZuH2akJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 221,
+          "like_count": 2407,
+          "listed_count": 2,
+          "media_count": 36,
+          "tweet_count": 504
+        },
+        "url": "",
+        "username": "Amechan1alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2088203025626386432"
+      ],
+      "media_source_tweet_id": [
+        "2088203029732602091"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1250915122278567936",
+          "name": "Obon Week"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+          "id": "1557697439489880065",
+          "name": "Travel & Transportation Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1250915122278567936",
+          "name": "Obon Week"
+        }
+      }
+    ],
+    "conversation_id": "2105696278411722920",
+    "created_at": "2026-10-01T16:28:09.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T17:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105696278411722920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2018580567282122752",
+          "start": 3,
+          "username": "to__africa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1uWgFhDItm",
+          "end": 135,
+          "expanded_url": "https://x.com/to__africa/status/2088203029732602091/photo/1",
+          "media_key": "3_2088203025626386432",
+          "start": 112,
+          "url": "https://t.co/1uWgFhDItm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105696278411722920",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2088203025626386432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088203029732602091",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @to__africa: 【海外旅行で笑気ガスを使う人へ：最低限知っておいてほしいこと】\n\nお盆で海外旅行でタイなど東南アジアに行かれる方も多いと思いますが\n笑気ガス（N₂O）を吸う際にはいくつかの注意点があります… https://t.co/1uWgFhDItm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 717,
+        "media_key": "3_2088203025626386432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPrJlolbUAAKDa-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088203025626386432"
+          ],
+          "media_source_tweet_id": [
+            "2088203029732602091"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1250915122278567936",
+              "name": "Obon Week"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1250915122278567936",
+              "name": "Obon Week"
+            }
+          }
+        ],
+        "conversation_id": "2105696278411722920",
+        "created_at": "2026-10-01T16:28:09.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T17:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105696278411722920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2018580567282122752",
+              "start": 3,
+              "username": "to__africa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1uWgFhDItm",
+              "end": 135,
+              "expanded_url": "https://x.com/to__africa/status/2088203029732602091/photo/1",
+              "media_key": "3_2088203025626386432",
+              "start": 112,
+              "url": "https://t.co/1uWgFhDItm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105696278411722920",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2088203025626386432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088203029732602091",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @to__africa: 【海外旅行で笑気ガスを使う人へ：最低限知っておいてほしいこと】\n\nお盆で海外旅行でタイなど東南アジアに行かれる方も多いと思いますが\n笑気ガス（N₂O）を吸う際にはいくつかの注意点があります… https://t.co/1uWgFhDItm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088203025626386432"
+          ]
+        },
+        "author_id": "2018580567282122752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1250915122278567936",
+              "name": "Obon Week"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1250915122278567936",
+              "name": "Obon Week"
+            }
+          }
+        ],
+        "conversation_id": "2088203029732602091",
+        "created_at": "2026-08-14T09:56:13.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T10:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088203029732602091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1uWgFhDItm",
+              "end": 118,
+              "expanded_url": "https://x.com/to__africa/status/2088203029732602091/photo/1",
+              "media_key": "3_2088203025626386432",
+              "start": 95,
+              "url": "https://t.co/1uWgFhDItm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088203029732602091",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2088203025626386432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "【海外旅行で笑気ガスを使う人へ：最低限知っておいてほしいこと】\n\nお盆で海外旅行でタイなど東南アジアに行かれる方も多いと思いますが\n笑気ガス（N₂O）を吸う際にはいくつかの注意点があります\n\nまず極端なダイエット中の方や食生活が乱れている方は吸引前にビタミンB12サプリを12時間前に1000mcg程度摂取してください\nビタミンB12が欠乏した状態で摂取すると亜急性連合性脊髄変性症といった神経障害を引き起こすリスクがあります\nまたできれば一般の方も吸引後はビタミンB12サプリを1000mcgを6日ほど摂取するのがオススメです\n\nまた吸う際は立って吸わないで、座って安全な姿勢が保てる場所で吸ってください\n水辺、道路付近など転倒すると危険な場所は要注意です"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 71675,
+          "like_count": 245,
+          "quote_count": 7,
+          "reply_count": 4,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "【海外旅行で笑気ガスを使う人へ：最低限知っておいてほしいこと】\n\nお盆で海外旅行でタイなど東南アジアに行かれる方も多いと思いますが\n笑気ガス（N₂O）を吸う際にはいくつかの注意点があります https://t.co/1uWgFhDItm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105696293230199028",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5632,
+          "following_count": 1031,
+          "like_count": 25875,
+          "listed_count": 10,
+          "media_count": 606,
+          "tweet_count": 8276
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T07:02:15.000Z",
+        "description": "ドラッグジャーナリズム\nハームリダクション\n違法・合法問わず薬物について化学・歴史・文化を一次資料を中心に科学的に基づいて読み解いていきます",
+        "id": "2018580567282122752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105570133477658709",
+        "name": "アフリカから",
+        "pinned_tweet_id": "2099786317135847475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018580567282122752/1770102379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018662815968735232/zGwlMpIk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4986,
+          "following_count": 65,
+          "like_count": 1089,
+          "listed_count": 14,
+          "media_count": 84,
+          "tweet_count": 269
+        },
+        "url": "",
+        "username": "to__africa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2123267921913008523",
+    "created_at": "2026-11-19T05:42:06.000Z",
+    "display_text_range": [
+      10,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T06:42:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123290702570258466"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123290702570258466",
+    "in_reply_to_user_id": "2120509008029310976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123267921913008523",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq ?窝哪里地域黑了，怎么给别人提供药物了😡细说不是胡说，改编不是乱编阿"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 282006,
+        "height": 1080,
+        "media_key": "13_2123267620971622400",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123267620971622400/img/ZzxFmUWr9ZD1LjNr.jpg",
+        "public_metrics": {
+          "view_count": 360
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123267620971622400/vid/avc1/1152x720/wwGic-vhDVMWv3vB.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123267620971622400/vid/avc1/432x270/0K4g4ZaNLJcA-bt6.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123267620971622400/vid/avc1/1728x1080/Au1fE1WpECAUO9dh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123267620971622400/pl/V8cExDrMAYuDu9S3.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123267620971622400/vid/avc1/576x360/tvrCpj__ZrfGODgn.mp4"
+          }
+        ],
+        "width": 1728
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2123267921913008523",
+        "created_at": "2026-11-19T05:42:06.000Z",
+        "display_text_range": [
+          10,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123290702570258466"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123290702570258466",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123267921913008523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq ?窝哪里地域黑了，怎么给别人提供药物了😡细说不是胡说，改编不是乱编阿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123267620971622400"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2123267921913008523",
+        "created_at": "2026-11-19T04:11:35.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:11:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123267921913008523"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J1rPZHY173",
+              "end": 35,
+              "expanded_url": "https://x.com/bghtmqwq/status/2123267921913008523/video/1",
+              "media_key": "13_2123267620971622400",
+              "start": 12,
+              "url": "https://t.co/J1rPZHY173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123267921913008523",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123267620971622400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 566,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "药圈人物志极速版（1） https://t.co/J1rPZHY173"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123290702570258466",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5952,
+          "following_count": 1042,
+          "like_count": 27072,
+          "listed_count": 12,
+          "media_count": 615,
+          "tweet_count": 8390
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123270015831142401",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 757,
+          "following_count": 128,
+          "like_count": 1543,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 582
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

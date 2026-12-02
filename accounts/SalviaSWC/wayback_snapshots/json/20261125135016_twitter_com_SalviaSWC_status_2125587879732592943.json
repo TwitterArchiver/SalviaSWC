@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2125295524937085388",
+    "created_at": "2026-11-25T13:50:16.000Z",
+    "display_text_range": [
+      14,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:50:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125587879732592943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "164224930",
+          "start": 0,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125587879732592943",
+    "in_reply_to_user_id": "164224930",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125295524937085388",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MinakoOikawa 呜呜好厉害🥺\n\n话说，我也是退役oier，可以fo一下嘛(小声)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2125295524937085388",
+        "created_at": "2026-11-25T13:50:16.000Z",
+        "display_text_range": [
+          14,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:50:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125587879732592943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "164224930",
+              "start": 0,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125587879732592943",
+        "in_reply_to_user_id": "164224930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125295524937085388",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinakoOikawa 呜呜好厉害🥺\n\n话说，我也是退役oier，可以fo一下嘛(小声)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "164224930",
+        "conversation_id": "2125295524937085388",
+        "created_at": "2026-11-24T18:28:33.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:28:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125295524937085388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SalviaSWC/stat…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/SalviaSWC/status/2125273829903929800",
+              "start": 145,
+              "url": "https://t.co/21qEJbnc1F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125295524937085388",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "冷知识。。我靠这个 noip1= 保送的。。当年第三题事一个巨傻逼的 dp。。。我一眼就会做了。。然后最后至今也不知道为什么拿了 0 分。。。。然后第四题事要给人人都会 20 分算法的题。。。。但我最后几十分钟无事可干。。。就加了一点搜索剪枝优化。。。最好靠这些优化。。真的就多拿了 10 分。。。。也就靠这个 10 分。。。弥补了第三题的爆 0.。。混了个 noip1=。。。。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 42243,
+          "like_count": 382,
+          "quote_count": 1,
+          "reply_count": 27,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125273829903929800",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "冷知识。。我靠这个 noip1= 保送的。。当年第三题事一个巨傻逼的 dp。。。我一眼就会做了。。然后最后至今也不知道为什么拿了 0 分。。。。然后第四题事要给人人都会 20 分算法的题。。。。但我最后几十分钟无事可干。。。就加了一点搜索剪枝优化。。。最好靠这些优化。。真的就多拿了 10 https://t.co/21qEJbnc1F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125587879732592943",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6036,
+          "following_count": 1044,
+          "like_count": 27265,
+          "listed_count": 11,
+          "media_count": 617,
+          "tweet_count": 8415
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2125571414401142895",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32081,
+          "following_count": 6465,
+          "like_count": 100999,
+          "listed_count": 159,
+          "media_count": 2890,
+          "tweet_count": 70906
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

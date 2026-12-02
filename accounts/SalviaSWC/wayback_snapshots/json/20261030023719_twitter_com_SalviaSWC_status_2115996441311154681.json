@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2115996441311154681",
+    "created_at": "2026-10-30T02:37:19.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T03:37:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115996441311154681"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Josh67Joshua/s…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/Josh67Joshua/status/2115914314632790019",
+          "start": 12,
+          "url": "https://t.co/ekP7MIIj6D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115996441311154681",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115914314632790019",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "GPT6.2#参宿四😭 https://t.co/ekP7MIIj6D"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2115996441311154681",
+        "created_at": "2026-10-30T02:37:19.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T03:37:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115996441311154681"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Josh67Joshua/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/Josh67Joshua/status/2115914314632790019",
+              "start": 12,
+              "url": "https://t.co/ekP7MIIj6D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115996441311154681",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115914314632790019",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "GPT6.2#参宿四😭 https://t.co/ekP7MIIj6D"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026115142245605376",
+        "conversation_id": "2115914314632790019",
+        "created_at": "2026-10-29T21:10:59.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T22:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115914314632790019"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115914314632790019",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 67014,
+          "like_count": 518,
+          "quote_count": 7,
+          "reply_count": 20,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "Bel, now understood to be short for GPT-6.2 Betelgeuse, is based on the Dougtrio pre-train series."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115996441311154681",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5800,
+          "following_count": 1053,
+          "like_count": 26859,
+          "listed_count": 10,
+          "media_count": 611,
+          "tweet_count": 8354
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T02:02:25.000Z",
+        "description": "ai modle leaker",
+        "id": "2026115142245605376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115965435099119745",
+        "name": "Nathan Daniels",
+        "pinned_tweet_id": "2109824986857066504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026115142245605376/1779222731",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 49,
+          "like_count": 679,
+          "listed_count": 5,
+          "media_count": 38,
+          "tweet_count": 203
+        },
+        "url": "",
+        "username": "Josh67Joshua",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

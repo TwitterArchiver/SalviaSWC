@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2126231524400132191",
+    "created_at": "2026-11-27T08:27:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:27:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126231524400132191"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1747704021341683712",
+          "start": 3,
+          "username": "LinerFunction"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "inline-function.github.io/Overdose-Wiki",
+          "end": 122,
+          "expanded_url": "https://inline-function.github.io/Overdose-Wiki",
+          "start": 99,
+          "status": 200,
+          "title": "ODW // Overdose Wiki",
+          "unwound_url": "https://inline-function.github.io/Overdose-Wiki",
+          "url": "https://t.co/FwdTjLZN7z"
+        },
+        {
+          "display_url": "t.co/2vd",
+          "end": 139,
+          "start": 123,
+          "url": "https://t.co/2vd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126231524400132191",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125742844782813336",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinerFunction: 免费开源视觉小说游戏《Overdose Wiki》v2.0版本发布！\n我们添加了新DLC《稍尽春风》，剧情方面会少很多，主要就是战斗爽。\n网页链接，点击即玩喵：https://t.co/FwdTjLZN7z https://t.co/2vd…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 455,
+        "media_key": "3_2125742733478232064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAnwODWgAAuW0Y.jpg",
+        "width": 960
+      },
+      {
+        "height": 870,
+        "media_key": "3_2125742745440464896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAnw6nXsAAxw6Q.jpg",
+        "width": 1549
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2126231524400132191",
+        "created_at": "2026-11-27T08:27:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:27:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126231524400132191"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1747704021341683712",
+              "start": 3,
+              "username": "LinerFunction"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "inline-function.github.io/Overdose-Wiki",
+              "end": 122,
+              "expanded_url": "https://inline-function.github.io/Overdose-Wiki",
+              "start": 99,
+              "status": 200,
+              "title": "ODW // Overdose Wiki",
+              "unwound_url": "https://inline-function.github.io/Overdose-Wiki",
+              "url": "https://t.co/FwdTjLZN7z"
+            },
+            {
+              "display_url": "t.co/2vd",
+              "end": 139,
+              "start": 123,
+              "url": "https://t.co/2vd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126231524400132191",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125742844782813336",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinerFunction: 免费开源视觉小说游戏《Overdose Wiki》v2.0版本发布！\n我们添加了新DLC《稍尽春风》，剧情方面会少很多，主要就是战斗爽。\n网页链接，点击即玩喵：https://t.co/FwdTjLZN7z https://t.co/2vd…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125742733478232064",
+            "3_2125742745440464896"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125742844782813336",
+        "created_at": "2026-11-26T00:06:03.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T01:06:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125742844782813336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "inline-function.github.io/Overdose-Wiki",
+              "end": 103,
+              "expanded_url": "https://inline-function.github.io/Overdose-Wiki",
+              "start": 80,
+              "status": 200,
+              "title": "ODW // Overdose Wiki",
+              "unwound_url": "https://inline-function.github.io/Overdose-Wiki",
+              "url": "https://t.co/FwdTjLZN7z"
+            },
+            {
+              "display_url": "pic.x.com/2vdQ0psbls",
+              "end": 127,
+              "expanded_url": "https://x.com/LinerFunction/status/2125742844782813336/photo/1",
+              "media_key": "3_2125742733478232064",
+              "start": 104,
+              "url": "https://t.co/2vdQ0psbls"
+            },
+            {
+              "display_url": "pic.x.com/2vdQ0psbls",
+              "end": 127,
+              "expanded_url": "https://x.com/LinerFunction/status/2125742844782813336/photo/2",
+              "media_key": "3_2125742745440464896",
+              "start": 104,
+              "url": "https://t.co/2vdQ0psbls"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125742844782813336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125742733478232064"
+          },
+          {
+            "media_key": "3_2125742745440464896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 2913,
+          "like_count": 53,
+          "quote_count": 4,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "免费开源视觉小说游戏《Overdose Wiki》v2.0版本发布！\n我们添加了新DLC《稍尽春风》，剧情方面会少很多，主要就是战斗爽。\n网页链接，点击即玩喵：https://t.co/FwdTjLZN7z https://t.co/2vdQ0psbls"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126231524400132191",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6056,
+          "following_count": 1048,
+          "like_count": 27420,
+          "listed_count": 10,
+          "media_count": 618,
+          "tweet_count": 8442
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-function",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function",
+                "start": 0,
+                "url": "https://t.co/GOWItROHKa"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2126169239136657748",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 86,
+          "like_count": 140,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 762
+        },
+        "url": "https://t.co/GOWItROHKa",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

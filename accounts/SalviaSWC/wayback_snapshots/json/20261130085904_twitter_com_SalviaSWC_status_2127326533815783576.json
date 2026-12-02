@@ -1,0 +1,491 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127307505411977216"
+      ],
+      "media_source_tweet_id": [
+        "2127307545786327353"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127326533815783576",
+    "created_at": "2026-11-30T08:59:04.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T09:59:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127326533815783576"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047433069116719104",
+          "start": 3,
+          "username": "N552AA8"
+        },
+        {
+          "end": 23,
+          "id": "2088873256132751360",
+          "start": 13,
+          "username": "mtfxynmtf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OI6ttRhkIj",
+          "end": 63,
+          "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/1",
+          "media_key": "3_2127307505411977216",
+          "start": 40,
+          "url": "https://t.co/OI6ttRhkIj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127326533815783576",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127307505411977216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127307545786327353",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @N552AA8: @mtfxynmtf \ntyw恶行总结（已置顶求转发 https://t.co/OI6ttRhkIj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127307505411977216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYW257wacAAliug.jpg",
+        "width": 920
+      },
+      {
+        "height": 373,
+        "media_key": "3_2127307513691590656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYW26ambUAAKscm.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127307522440884225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYW267Ma8AEtytM.jpg",
+        "width": 759
+      },
+      {
+        "height": 553,
+        "media_key": "3_2127307529847984128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYW27WyaUAAemT0.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127307537246756864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYW27yWaoAAF9Zt.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127307505411977216"
+          ],
+          "media_source_tweet_id": [
+            "2127307545786327353"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127326533815783576",
+        "created_at": "2026-11-30T08:59:04.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T09:59:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127326533815783576"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047433069116719104",
+              "start": 3,
+              "username": "N552AA8"
+            },
+            {
+              "end": 23,
+              "id": "2088873256132751360",
+              "start": 13,
+              "username": "mtfxynmtf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 63,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/1",
+              "media_key": "3_2127307505411977216",
+              "start": 40,
+              "url": "https://t.co/OI6ttRhkIj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127326533815783576",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127307505411977216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127307545786327353",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @N552AA8: @mtfxynmtf \ntyw恶行总结（已置顶求转发 https://t.co/OI6ttRhkIj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127307505411977216",
+            "3_2127307513691590656",
+            "3_2127307522440884225",
+            "3_2127307529847984128",
+            "3_2127307537246756864"
+          ]
+        },
+        "author_id": "2047433069116719104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127307545786327353",
+        "created_at": "2026-11-30T07:43:37.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:43:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127307545786327353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088873256132751360",
+              "start": 0,
+              "username": "mtfxynmtf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 50,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/1",
+              "media_key": "3_2127307505411977216",
+              "start": 27,
+              "url": "https://t.co/OI6ttRhkIj"
+            },
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 50,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/2",
+              "media_key": "3_2127307513691590656",
+              "start": 27,
+              "url": "https://t.co/OI6ttRhkIj"
+            },
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 50,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/3",
+              "media_key": "3_2127307522440884225",
+              "start": 27,
+              "url": "https://t.co/OI6ttRhkIj"
+            },
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 50,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/4",
+              "media_key": "3_2127307529847984128",
+              "start": 27,
+              "url": "https://t.co/OI6ttRhkIj"
+            },
+            {
+              "display_url": "pic.x.com/OI6ttRhkIj",
+              "end": 50,
+              "expanded_url": "https://x.com/N552AA8/status/2127307545786327353/photo/5",
+              "media_key": "3_2127307537246756864",
+              "start": 27,
+              "url": "https://t.co/OI6ttRhkIj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127307545786327353",
+        "in_reply_to_user_id": "2088873256132751360",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127307505411977216"
+          },
+          {
+            "media_key": "3_2127307513691590656"
+          },
+          {
+            "media_key": "3_2127307522440884225"
+          },
+          {
+            "media_key": "3_2127307529847984128"
+          },
+          {
+            "media_key": "3_2127307537246756864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 456,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "@mtfxynmtf \ntyw恶行总结（已置顶求转发 https://t.co/OI6ttRhkIj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127326533815783576",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6074,
+          "following_count": 1069,
+          "like_count": 27615,
+          "listed_count": 10,
+          "media_count": 621,
+          "tweet_count": 8470
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:51:07.000Z",
+        "description": "08/mtf/ENTP-T/ASD/C-PTSD/ADHD/ALevel高二数学高数物理化学心理/双相混合性发作/BPD/重度焦虑/重度失眠/家长不稳定党/hrt：2024-8-25/ 小证：2024-12-15/坐标上海/oder💊/长在春风中，活在药效里！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "n552aa.github.io",
+                "end": 23,
+                "expanded_url": "http://n552aa.github.io",
+                "start": 0,
+                "url": "https://t.co/ugd1wwbKjr"
+              }
+            ]
+          }
+        },
+        "id": "2047433069116719104",
+        "is_identity_verified": false,
+        "location": "参宿四",
+        "most_recent_tweet_id": "2127309630493855834",
+        "name": "N552AA🍥🍜🍣🍕💊🍫（八代目）",
+        "pinned_tweet_id": "2127307545786327353",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047433261555576832/tJJpmxLi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1211,
+          "following_count": 211,
+          "like_count": 777,
+          "listed_count": 3,
+          "media_count": 43,
+          "tweet_count": 368
+        },
+        "url": "https://t.co/ugd1wwbKjr",
+        "username": "N552AA8",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 | 大老婆@shaoxiancao1314 ｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 79,
+                "username": "shaoxiancao1314"
+              }
+            ]
+          }
+        },
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2127312932312633431",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2126918311141142718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1375,
+          "following_count": 32,
+          "like_count": 26,
+          "listed_count": 3,
+          "media_count": 67,
+          "tweet_count": 743
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

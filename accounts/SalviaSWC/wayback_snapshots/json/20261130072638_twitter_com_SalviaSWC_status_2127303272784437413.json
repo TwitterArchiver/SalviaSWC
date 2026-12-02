@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2127118144787673534",
+    "created_at": "2026-11-30T07:26:38.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T08:26:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127303272784437413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1761276200998129664",
+          "start": 0,
+          "username": "ninoyukishio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127303272784437413",
+    "in_reply_to_user_id": "1761276200998129664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127128997456957854",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ninoyukishio 这样嘛......"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2127118144787673534",
+        "created_at": "2026-11-30T07:26:38.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:26:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127303272784437413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1761276200998129664",
+              "start": 0,
+              "username": "ninoyukishio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127303272784437413",
+        "in_reply_to_user_id": "1761276200998129664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127128997456957854",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ninoyukishio 这样嘛......"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1761276200998129664",
+        "conversation_id": "2127118144787673534",
+        "created_at": "2026-11-29T19:54:07.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T20:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127128997456957854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1659962043460354050",
+              "start": 0,
+              "username": "SalviaSWC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127128997456957854",
+        "in_reply_to_user_id": "1659962043460354050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127118144787673534",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SalviaSWC 雪的第一个号蓝标第三天才发 后面的就是秒发了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127303272784437413",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6070,
+          "following_count": 1059,
+          "like_count": 27585,
+          "listed_count": 10,
+          "media_count": 621,
+          "tweet_count": 8457
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-24T06:25:51.000Z",
+        "description": "妮诺雪子的二号机喵 大号似掉惹...\n本体是蓝白毛异色瞳猫猫 灵魂于2010年降生在一个错误的身体里\n已炸柜 | 断糖中 | 170cm/50kg 最想梦到自己变成160小loli了...\n是一只会打CS的猫 前完美1.21rt钻S喵 是指挥狙喵 还是前社区赛事主办方\n最好的妹妹立秋@Rissyuuu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 151,
+                "start": 142,
+                "username": "Rissyuuu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/1163724366",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/1163724366",
+                "start": 0,
+                "url": "https://t.co/GJ1XyqO3I3"
+              }
+            ]
+          }
+        },
+        "id": "1761276200998129664",
+        "is_identity_verified": false,
+        "location": "雪猫窝 | Yukineko_Nest",
+        "most_recent_tweet_id": "2127253331240456444",
+        "name": "妮诺雪汐🍥🏳️‍⚧️二号机",
+        "pinned_tweet_id": "2126730373904371784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1761276200998129664/1795890157",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126718518880329728/7xje3SE0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 236,
+          "like_count": 243,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 77
+        },
+        "url": "https://t.co/GJ1XyqO3I3",
+        "username": "ninoyukishio",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122464240518782976",
+        "3_2122464254414524416",
+        "3_2122464267555213312",
+        "3_2122464279408398336"
+      ],
+      "media_source_tweet_id": [
+        "2122464288627360029",
+        "2122464288627360029",
+        "2122464288627360029",
+        "2122464288627360029"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122967208896631187",
+    "created_at": "2026-11-18T08:16:40.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T09:16:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122967208896631187"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1747704021341683712",
+          "start": 3,
+          "username": "LinerFunction"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2aTRIMneE7",
+          "end": 115,
+          "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/1",
+          "media_key": "3_2122464240518782976",
+          "start": 92,
+          "url": "https://t.co/2aTRIMneE7"
+        },
+        {
+          "display_url": "pic.x.com/2aTRIMneE7",
+          "end": 115,
+          "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/2",
+          "media_key": "3_2122464254414524416",
+          "start": 92,
+          "url": "https://t.co/2aTRIMneE7"
+        },
+        {
+          "display_url": "pic.x.com/2aTRIMneE7",
+          "end": 115,
+          "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/3",
+          "media_key": "3_2122464267555213312",
+          "start": 92,
+          "url": "https://t.co/2aTRIMneE7"
+        },
+        {
+          "display_url": "pic.x.com/2aTRIMneE7",
+          "end": 115,
+          "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/4",
+          "media_key": "3_2122464279408398336",
+          "start": 92,
+          "url": "https://t.co/2aTRIMneE7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122967208896631187",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122464240518782976"
+      },
+      {
+        "media_key": "3_2122464254414524416"
+      },
+      {
+        "media_key": "3_2122464267555213312"
+      },
+      {
+        "media_key": "3_2122464279408398336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122464288627360029",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinerFunction: 《Overdose Wiki》——视觉小说与回合制卡牌对战游戏。主线三章（7/49/50成），DLC一章（74），其余零散支线参考其他odw报告 https://t.co/2aTRIMneE7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 540,
+        "media_key": "3_2122464240518782976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSB-0CXYAAL8GH.jpg",
+        "width": 960
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2122464254414524416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSB_nzXkAA-Vtr.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2122464267555213312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSCAYwWkAACjav.jpg",
+        "width": 1920
+      },
+      {
+        "height": 540,
+        "media_key": "3_2122464279408398336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSCBE6X0AADp9L.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122464240518782976",
+            "3_2122464254414524416",
+            "3_2122464267555213312",
+            "3_2122464279408398336"
+          ],
+          "media_source_tweet_id": [
+            "2122464288627360029",
+            "2122464288627360029",
+            "2122464288627360029",
+            "2122464288627360029"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122967208896631187",
+        "created_at": "2026-11-18T08:16:40.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:16:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122967208896631187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1747704021341683712",
+              "start": 3,
+              "username": "LinerFunction"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 115,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/1",
+              "media_key": "3_2122464240518782976",
+              "start": 92,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 115,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/2",
+              "media_key": "3_2122464254414524416",
+              "start": 92,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 115,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/3",
+              "media_key": "3_2122464267555213312",
+              "start": 92,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 115,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/4",
+              "media_key": "3_2122464279408398336",
+              "start": 92,
+              "url": "https://t.co/2aTRIMneE7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122967208896631187",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122464240518782976"
+          },
+          {
+            "media_key": "3_2122464254414524416"
+          },
+          {
+            "media_key": "3_2122464267555213312"
+          },
+          {
+            "media_key": "3_2122464279408398336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122464288627360029",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinerFunction: 《Overdose Wiki》——视觉小说与回合制卡牌对战游戏。主线三章（7/49/50成），DLC一章（74），其余零散支线参考其他odw报告 https://t.co/2aTRIMneE7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122464240518782976",
+            "3_2122464254414524416",
+            "3_2122464267555213312",
+            "3_2122464279408398336"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122464288627360029",
+        "created_at": "2026-11-16T22:58:14.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T23:58:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122464288627360029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 96,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/1",
+              "media_key": "3_2122464240518782976",
+              "start": 73,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 96,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/2",
+              "media_key": "3_2122464254414524416",
+              "start": 73,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 96,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/3",
+              "media_key": "3_2122464267555213312",
+              "start": 73,
+              "url": "https://t.co/2aTRIMneE7"
+            },
+            {
+              "display_url": "pic.x.com/2aTRIMneE7",
+              "end": 96,
+              "expanded_url": "https://x.com/LinerFunction/status/2122464288627360029/photo/4",
+              "media_key": "3_2122464279408398336",
+              "start": 73,
+              "url": "https://t.co/2aTRIMneE7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122464288627360029",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122464240518782976"
+          },
+          {
+            "media_key": "3_2122464254414524416"
+          },
+          {
+            "media_key": "3_2122464267555213312"
+          },
+          {
+            "media_key": "3_2122464279408398336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 4230,
+          "like_count": 139,
+          "quote_count": 9,
+          "reply_count": 15,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "《Overdose Wiki》——视觉小说与回合制卡牌对战游戏。主线三章（7/49/50成），DLC一章（74），其余零散支线参考其他odw报告 https://t.co/2aTRIMneE7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122967208896631187",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5939,
+          "following_count": 1042,
+          "like_count": 27052,
+          "listed_count": 12,
+          "media_count": 615,
+          "tweet_count": 8386
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-functio…",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function/Sublimation",
+                "start": 0,
+                "url": "https://t.co/h25ZLKfAn3"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2122816905568469011",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 73,
+          "like_count": 112,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 624
+        },
+        "url": "https://t.co/h25ZLKfAn3",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
