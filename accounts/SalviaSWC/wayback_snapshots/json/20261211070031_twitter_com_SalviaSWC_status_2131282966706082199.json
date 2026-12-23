@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2131258442119815527",
+    "created_at": "2026-12-11T07:00:31.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T08:00:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131282966706082199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131282966706082199",
+    "in_reply_to_user_id": "2120509008029310976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131258442119815527",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq 怎么还有这种的啊()"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2781,
+        "media_key": "3_2131258320212336640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPAJnzaIAAbO1V.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2781,
+        "media_key": "3_2131258334808522752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPAKeLaQAAPV8d.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2781,
+        "media_key": "3_2131258355054428160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPALpmaQAAY9ox.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2781,
+        "media_key": "3_2131258385639366656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPANbibYAAYA1c.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2131258442119815527",
+        "created_at": "2026-12-11T07:00:31.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T08:00:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131282966706082199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131282966706082199",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131258442119815527",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq 怎么还有这种的啊()"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131258320212336640",
+            "3_2131258334808522752",
+            "3_2131258355054428160",
+            "3_2131258385639366656"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131258442119815527",
+        "created_at": "2026-12-11T05:23:04.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:23:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131258442119815527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "药娘云机场的官方群聊，官方通知频道： https://t.me/YaoNiangYun",
+              "display_url": "t.me/MTFVPN",
+              "end": 105,
+              "expanded_url": "https://t.me/MTFVPN",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 82,
+              "status": 200,
+              "title": "药娘云群聊",
+              "unwound_url": "https://t.me/MTFVPN",
+              "url": "https://t.co/BZ1Oa2EFSW"
+            },
+            {
+              "display_url": "pic.x.com/eDLKVi8Z4i",
+              "end": 129,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131258442119815527/photo/1",
+              "media_key": "3_2131258320212336640",
+              "start": 106,
+              "url": "https://t.co/eDLKVi8Z4i"
+            },
+            {
+              "display_url": "pic.x.com/eDLKVi8Z4i",
+              "end": 129,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131258442119815527/photo/2",
+              "media_key": "3_2131258334808522752",
+              "start": 106,
+              "url": "https://t.co/eDLKVi8Z4i"
+            },
+            {
+              "display_url": "pic.x.com/eDLKVi8Z4i",
+              "end": 129,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131258442119815527/photo/3",
+              "media_key": "3_2131258355054428160",
+              "start": 106,
+              "url": "https://t.co/eDLKVi8Z4i"
+            },
+            {
+              "display_url": "pic.x.com/eDLKVi8Z4i",
+              "end": 129,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131258442119815527/photo/4",
+              "media_key": "3_2131258385639366656",
+              "start": 106,
+              "url": "https://t.co/eDLKVi8Z4i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131258442119815527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131258320212336640"
+          },
+          {
+            "media_key": "3_2131258334808522752"
+          },
+          {
+            "media_key": "3_2131258355054428160"
+          },
+          {
+            "media_key": "3_2131258385639366656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1359,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "牢唐严选喵：\n药娘用药娘云喵！ 1.99元/100g 5.99元/1000g 全都可以用家宽\n几乎全是家宽节点 全网最便宜的家宽机场了\n官网：药娘云.com\n群聊：https://t.co/BZ1Oa2EFSW https://t.co/eDLKVi8Z4i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131282966706082199",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6127,
+          "following_count": 1086,
+          "like_count": 27874,
+          "listed_count": 10,
+          "media_count": 624,
+          "tweet_count": 8523
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 / 前上海CSP-S省一 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名 / @chicosiaasgard",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 134,
+                "username": "chicosiaasgard"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131282902696812590",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2088,
+          "following_count": 222,
+          "like_count": 6025,
+          "listed_count": 4,
+          "media_count": 202,
+          "tweet_count": 2367
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128618652836487168",
+        "3_2128618913449558016"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128620010495258718",
+    "created_at": "2026-12-03T22:38:53.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T23:38:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128620010495258718"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/es2ppFyLEV",
+          "end": 39,
+          "expanded_url": "https://x.com/SalviaSWC/status/2128620010495258718/photo/1",
+          "media_key": "3_2128618652836487168",
+          "start": 16,
+          "url": "https://t.co/es2ppFyLEV"
+        },
+        {
+          "display_url": "pic.x.com/es2ppFyLEV",
+          "end": 39,
+          "expanded_url": "https://x.com/SalviaSWC/status/2128620010495258718/photo/2",
+          "media_key": "3_2128618913449558016",
+          "start": 16,
+          "url": "https://t.co/es2ppFyLEV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128620010495258718",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128618652836487168"
+      },
+      {
+        "media_key": "3_2128618913449558016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "基米奈这波神了，真的是很懂啊😆 https://t.co/es2ppFyLEV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2128618652836487168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYpfYwiW4AA_gZk.jpg",
+        "width": 1086
+      },
+      {
+        "height": 1828,
+        "media_key": "3_2128618913449558016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYpfn7ZWwAAvl5p.jpg",
+        "width": 2630
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128618652836487168",
+            "3_2128618913449558016"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128620010495258718",
+        "created_at": "2026-12-03T22:38:53.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T23:38:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128620010495258718"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/es2ppFyLEV",
+              "end": 39,
+              "expanded_url": "https://x.com/SalviaSWC/status/2128620010495258718/photo/1",
+              "media_key": "3_2128618652836487168",
+              "start": 16,
+              "url": "https://t.co/es2ppFyLEV"
+            },
+            {
+              "display_url": "pic.x.com/es2ppFyLEV",
+              "end": 39,
+              "expanded_url": "https://x.com/SalviaSWC/status/2128620010495258718/photo/2",
+              "media_key": "3_2128618913449558016",
+              "start": 16,
+              "url": "https://t.co/es2ppFyLEV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128620010495258718",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128618652836487168"
+          },
+          {
+            "media_key": "3_2128618913449558016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "基米奈这波神了，真的是很懂啊😆 https://t.co/es2ppFyLEV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128620010495258718",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6092,
+          "following_count": 1086,
+          "like_count": 27734,
+          "listed_count": 10,
+          "media_count": 623,
+          "tweet_count": 8505
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

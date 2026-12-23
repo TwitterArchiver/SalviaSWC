@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131299986801635328"
+      ],
+      "media_source_tweet_id": [
+        "2131299994984734981"
+      ]
+    },
+    "author_id": "1659962043460354050",
+    "conversation_id": "2131375757003796937",
+    "created_at": "2026-12-11T13:09:14.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T14:09:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131375757003796937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2120509008029310976",
+          "start": 3,
+          "username": "bghtmqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9vaXasq0jR",
+          "end": 68,
+          "expanded_url": "https://x.com/bghtmqwq/status/2131299994984734981/photo/1",
+          "media_key": "3_2131299986801635328",
+          "start": 45,
+          "url": "https://t.co/9vaXasq0jR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131375757003796937",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131299986801635328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131299994984734981",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bghtmqwq: 如何评价环状线还没分清楚pr和jb是什么药就开始引导网暴南鹤 https://t.co/9vaXasq0jR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1616,
+        "media_key": "3_2131299986801635328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPmC78bMAA_oGG.jpg",
+        "width": 1193
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131299986801635328"
+          ],
+          "media_source_tweet_id": [
+            "2131299994984734981"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "conversation_id": "2131375757003796937",
+        "created_at": "2026-12-11T13:09:14.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T14:09:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131375757003796937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2120509008029310976",
+              "start": 3,
+              "username": "bghtmqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9vaXasq0jR",
+              "end": 68,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131299994984734981/photo/1",
+              "media_key": "3_2131299986801635328",
+              "start": 45,
+              "url": "https://t.co/9vaXasq0jR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131375757003796937",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131299986801635328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131299994984734981",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bghtmqwq: 如何评价环状线还没分清楚pr和jb是什么药就开始引导网暴南鹤 https://t.co/9vaXasq0jR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131299986801635328"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2131299994984734981",
+        "created_at": "2026-12-11T08:08:11.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131299994984734981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9vaXasq0jR",
+              "end": 54,
+              "expanded_url": "https://x.com/bghtmqwq/status/2131299994984734981/photo/1",
+              "media_key": "3_2131299986801635328",
+              "start": 31,
+              "url": "https://t.co/9vaXasq0jR"
+            },
+            {
+              "display_url": "x.com/CyberKanjousen…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/CyberKanjousen/status/2131180915464319158",
+              "start": 55,
+              "url": "https://t.co/WwDx0KtZQs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131299994984734981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131299986801635328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3923,
+          "like_count": 41,
+          "quote_count": 3,
+          "reply_count": 28,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131180915464319158",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如何评价环状线还没分清楚pr和jb是什么药就开始引导网暴南鹤 https://t.co/9vaXasq0jR https://t.co/WwDx0KtZQs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n🚧简介施工中🚧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131375757003796937",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6131,
+          "following_count": 1090,
+          "like_count": 27905,
+          "listed_count": 10,
+          "media_count": 624,
+          "tweet_count": 8527
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 / 前上海CSP-S省一 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名 / @chicosiaasgard",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 134,
+                "username": "chicosiaasgard"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131373662167343229",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2131258442119815527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2098,
+          "following_count": 226,
+          "like_count": 6158,
+          "listed_count": 4,
+          "media_count": 207,
+          "tweet_count": 2450
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

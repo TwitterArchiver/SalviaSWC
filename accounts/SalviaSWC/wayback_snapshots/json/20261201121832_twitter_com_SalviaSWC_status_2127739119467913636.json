@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1659962043460354050",
+    "conversation_id": "2127307618586615898",
+    "created_at": "2026-12-01T12:18:32.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:18:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127739119467913636"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1943859606679433220",
+          "start": 0,
+          "username": "nimo__w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127739119467913636",
+    "in_reply_to_user_id": "1943859606679433220",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127362082068959512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nimo__w 回了喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659962043460354050",
+        "conversation_id": "2127307618586615898",
+        "created_at": "2026-12-01T12:18:32.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:18:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127739119467913636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1943859606679433220",
+              "start": 0,
+              "username": "nimo__w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127739119467913636",
+        "in_reply_to_user_id": "1943859606679433220",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127362082068959512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nimo__w 回了喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1943859606679433220",
+        "conversation_id": "2127307618586615898",
+        "created_at": "2026-11-30T11:20:19.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:20:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127362082068959512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1659962043460354050",
+              "start": 0,
+              "username": "SalviaSWC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127362082068959512",
+        "in_reply_to_user_id": "1659962043460354050",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127307618586615898",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SalviaSWC 窝🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127739119467913636",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6075,
+          "following_count": 1081,
+          "like_count": 27683,
+          "listed_count": 10,
+          "media_count": 622,
+          "tweet_count": 8491
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-12T02:27:14.000Z",
+        "description": "幸せになりたい 自伤 🩸| 💊🚪88\n成分复杂爱搞点cos，养点爬宠🐍臭卖爬的...\n长期往返中泰🇹🇭因为还是个臭卖佛牌的...\n🚪内是纯💚陪聊 线下只接纯💚地陪 cos委托",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "od-wiki.com",
+                "end": 23,
+                "expanded_url": "http://od-wiki.com",
+                "start": 0,
+                "url": "https://t.co/mMwu85epaK"
+              }
+            ]
+          }
+        },
+        "id": "1943859606679433220",
+        "is_identity_verified": false,
+        "location": "Silom, Thailand",
+        "most_recent_tweet_id": "2127713764976062650",
+        "name": "nimo",
+        "pinned_tweet_id": "2104941677693812807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943859606679433220/1790295332",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113605038316949504/yErEUt9Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2317,
+          "following_count": 40,
+          "like_count": 156,
+          "listed_count": 7,
+          "media_count": 89,
+          "tweet_count": 218
+        },
+        "url": "https://t.co/mMwu85epaK",
+        "username": "nimo__w",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
